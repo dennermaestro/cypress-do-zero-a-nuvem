@@ -12,7 +12,7 @@ npx cypress run --spec cypress/e2e/CAC-TAT.cy.js      # um arquivo
 ```
 
 - `npm run test:cloud` grava no Cypress Cloud e precisa de `CYPRESS_RECORD_KEY`. É o comando do CI; localmente, use `npm test`.
-- Os scripts `:mobile` passam `viewportWidth` duas vezes. Para simular celular, use `npx cypress run --config viewportWidth=410,viewportHeight=860`.
+- `npm run test:mobile` e `npm run cy:open:mobile` rodam com tela de celular (410 × 860).
 
 ## Onde fica cada coisa
 
